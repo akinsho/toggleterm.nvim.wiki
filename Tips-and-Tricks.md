@@ -1,9 +1,6 @@
 User contributed tips and tricks for how to do cool things with toggleterm
 Please feel free to add yours in.
 
-# Table of Contents
-1. [Windows](##Windows)
-
 ## Windows
 ### Using Toggleterm with Powershell
 toggleterm can be used with [PowerShell](https://github.com/powershell/powershell), but some extra configuration is required.
