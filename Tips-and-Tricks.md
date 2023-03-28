@@ -58,3 +58,42 @@ Helpful links may be:
 
 https://github.com/neovim/neovim/issues/15634  
 https://github.com/akinsho/toggleterm.nvim/issues/178
+
+## Init a terminal if not exist
+
+By default, if no terminal exists. The command "ToggleTermToggleAll" will not show any terminal at first. So this function will help you in this case.
+If a terminal buffer with the name 'toggleterm#' exists, it will be toggled. Otherwise, a new one will be created.
+
+```lua
+local M = {}
+
+M.init_or_toggle = function()
+	vim.cmd([[ ToggleTermToggleAll ]])
+
+	-- list current buffers
+	local buffers = vim.api.nvim_list_bufs()
+
+	-- check if toggleterm buffer exists. If not then create one by vim.cmd [[ exe 1 . "ToggleTerm" ]]
+	local toggleterm_exists = false
+	for _, buf in ipairs(buffers) do
+		local buf_name = vim.api.nvim_buf_get_name(buf)
+		if buf_name:find("toggleterm#") then
+			toggleterm_exists = true
+			break
+		end
+	end
+
+	if not toggleterm_exists then
+		vim.cmd([[ exe 1 . "ToggleTerm" ]])
+	end
+end
+
+return M
+```
+
+```lua
+-- which key
+{
+  t = { require("your_terminal_config").init_or_toggle, " Toggle Terminal(s)" },
+}
+```
