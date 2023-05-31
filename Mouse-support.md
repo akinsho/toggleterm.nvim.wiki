@@ -1,6 +1,6 @@
 Due to [this open neovim bug](https://github.com/neovim/neovim/issues/21106), some extra steps must be performed in order to enable mouse support.
 
-## Enabing mouse support
+## Enabing mouse support for ToggleTerm
 
 In order to enable mouse support for ToggleTerm and/or neovim's terminal. You must
 
@@ -8,7 +8,7 @@ In order to enable mouse support for ToggleTerm and/or neovim's terminal. You mu
 
 This will make the mouse behave like a normal terminal.
 
-## Fixing terminal programs
+## Enabing mouse support for terminal programs
 
 But before launching a terminal program, an extra step needs to be done.
 
