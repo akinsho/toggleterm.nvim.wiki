@@ -28,4 +28,6 @@ This will enable mouse support inside of the terminal program.
 
     set mouse="a"
 
+
+## Notes
 This implementation provides 100% mouse support, including left mouse, right mouse, scroll wheeel, and middle click. To make it work, make sure you have this setted `TERM=xterm256color`. Other TERM  values may not work as expected.
