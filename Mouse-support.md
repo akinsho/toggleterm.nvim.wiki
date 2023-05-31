@@ -2,7 +2,7 @@ Due to [this open neovim bug](https://github.com/neovim/neovim/issues/21106), so
 
 ## Enabing mouse support
 
-In order to enable mouse support for ToggleTerm and/or neovim's terminal. You must set:
+In order to enable mouse support for ToggleTerm and/or neovim's terminal. You must
 
     set mouse=""
 
