@@ -22,6 +22,8 @@ printf "\x1b[?1000l" # Unset term code
 set mouse=""          # This gives us a normal mouse on the term
 ```
 
+This will enable mouse support inside of the terminal program.
+
 ## Restoring mouse support when leaving the term
 
     set mouse="a"
