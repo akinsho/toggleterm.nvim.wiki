@@ -1,3 +1,4 @@
+## Enabing mouse support
 In order to enable mouse support for ToggleTerm and/or neovim's terminal. You must set:
 
     set mouse=""
