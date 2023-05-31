@@ -24,7 +24,7 @@ set mouse=""          # This gives us a normal mouse on the term
 
 This will enable mouse support inside of the terminal program.
 
-## Restoring mouse support when leaving the term
+## Restoring neovim mouse support when leaving the term
 
     set mouse="a"
 
