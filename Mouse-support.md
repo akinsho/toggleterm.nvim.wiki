@@ -13,13 +13,13 @@ This will make the mouse behave like a normal terminal.
 But before launching a terminal program, an extra step needs to be done.
 
 ```sh
-set mouse="a"         # Restore mouse support → run this in neovim, the rest goes on the terminal.
+set mouse="a"        # Restore mouse support → run this in neovim, the rest goes on the terminal.
 printf "\x1b[?1000h" # Set term code
 
 # run your terminal program here
 
 printf "\x1b[?1000l" # Unset term code
-set mouse=""          # This gives us a normal mouse on the term
+set mouse=""         # This gives us a normal mouse on the term
 ```
 
 This will enable mouse support inside of the terminal program.
