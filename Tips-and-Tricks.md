@@ -59,6 +59,25 @@ Helpful links may be:
 https://github.com/neovim/neovim/issues/15634  
 https://github.com/akinsho/toggleterm.nvim/issues/178
 
+### Using Toggleterm with GitBash
+
+```lua
+require'toggleterm'.setup({
+    open_mapping = '<C-\\>',
+    start_in_insert = true,
+    direction = 'float',
+})
+```
+
+Then find a nice place to place below:
+
+```lua
+vim.cmd [[let &shell = '"<Path to Your GitBash>"']]
+vim.cmd [[let &shellcmdflag = '-s']]
+```
+
+Save all, enable, and then restart your lady (just kidding) (it works on my PC anyway, using Windows terminal with nushell) :P 
+
 ## Init a terminal if not exist
 
 By default, if no terminal exists. The command "ToggleTermToggleAll" will not show any terminal at first. So this function will help you in this case.
