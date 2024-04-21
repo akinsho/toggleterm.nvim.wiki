@@ -25,5 +25,6 @@ shell = function()
   else
     shell = vim.o.shell
   end
+  return shell
 end,
 ``` 
